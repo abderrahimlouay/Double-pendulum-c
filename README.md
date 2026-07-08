@@ -12,7 +12,7 @@ A real-time double pendulum simulation in C using raylib and raygui.
 ## Build
 
 ```bash
-gcc pendulum2.c -o pendulum -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
+gcc pendulum_sem.c -o pendulum -lraylib -lGL -lm -lpthread -ldl -lrt -lX11
 ```
 
 ## Controls
